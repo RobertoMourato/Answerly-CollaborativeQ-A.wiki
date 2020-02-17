@@ -1,15 +1,6 @@
 # Collaborative Q&A
 
-## Project
-
-### Team
-
-* Antonio Pedro Reis Ribeiro Sousa Dantas, up201703878@fe.up.pt
-* Eduardo João Santana Macedo, up201703658@fe.up.pt
-* Nuno Miguel Teixeira Cardoso, up201706162@fe.up.pt
-* Paulo Roberto Dias Mourato, up201705616@fe.up.pt
-
-### Artefacts
+## Project Artefacts
 
 * User Requirements specification
   * [A1: Project presentation](a1)
@@ -25,6 +16,17 @@
 * Product and Presentation
   * [A9: Product](a9)
   * [A10: Presentation and discussion](a10)
+
+## Artefacts Checklist
+
+* The artefacts checklist is available at: <url-to-g.uporto-sheet>
+
+## Team
+
+* Antonio Pedro Reis Ribeiro Sousa Dantas, up201703878@fe.up.pt
+* Eduardo João Santana Macedo, up201703658@fe.up.pt
+* Nuno Miguel Teixeira Cardoso, up201706162@fe.up.pt
+* Paulo Roberto Dias Mourato, up201705616@fe.up.pt
 
 ***
 GROUP2064, 17/02/2020
