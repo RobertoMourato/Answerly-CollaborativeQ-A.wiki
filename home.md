@@ -1,4 +1,4 @@
-# Collaborative Q&A
+# Answerly
 
 ## Project Artefacts
 
